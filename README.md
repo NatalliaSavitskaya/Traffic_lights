@@ -2,6 +2,11 @@
 
 ## Running Jest Tests
 
+Set up **chai**:
+```bash
+npm install chai --save-dev
+```
+Then run tests with the following command:
 ```bash
 npm test
 ```
