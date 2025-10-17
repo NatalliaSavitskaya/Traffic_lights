@@ -11,6 +11,18 @@ Then run tests with the following command:
 npm test
 ```
 
+## Bug reporting
+
+### Bug: TrafficLight_next_DoesNotLoop
+**Short description:** The "next" method does not loop the color switching in a cycle.<br>
+**Expected result:** Applying the next method to the red color switches it to green.<br>
+**Actual result:** Applying the next method to the red color throws an error.<br>
+
+### Bug: TrafficLight_colorAmount_returnsWrongAmountOfColors
+**Short description:** Wrong calculations in "colorAmount" method.<br>
+**Expected result:** "colorAmount" method returns the amount of available colors.<br>
+**Actual result:** "colorAmount" method returns the amount of available colors increased by 1.<br>
+
 ## Task resolved in the project
 
 **Task:** cover class TrafficLight by unit tests
